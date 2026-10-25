@@ -481,6 +481,8 @@
 "permissions.video-overlay.desc" = "يمكن لهذه الإضافة أن توفر محتوى إضافياً في الجزء العلوي من الفيديو.";
 "permissions.file-system.name" = "الوصول إلى نظام الملفات";
 "permissions.file-system.desc" = "يمكن لهذه الإضافة قراءة أو كتابة الملفات على القرص الخاص بك، بما في ذلك المعلومات الحساسة. يمكنها أيضًا الاتصال بالبرامج أو التطبيقات الأخرى التي يمكن أن تضر بجهاز الكمبيوتر الخاص بك. لذا تأكد من التحقق من المصدر.";
+"permissions.execute.name" = "Execute programs";
+"permissions.execute.desc" = "This plugin can run other programs or applications on your computer, which may harm your system or access sensitive data. So be sure to verify the source.";
 
 "plugin.install" = "تثبيت";
 "plugin.installed" = "مثبت";
