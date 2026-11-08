@@ -261,6 +261,7 @@
 "alert.wrong_url_format" = "تنسيق عنوان URL خاطئ.";
 
 "alert.error_open" = "لا يمكن فتح الملف أو عرضه!";
+"alert.error_open.detailed" = "Cannot open file or stream: %@";
 "alert.error_finding_file" = "لا يمكن العثور على %@ ملف!";
 "alert.error_loading_script" = "لا يمكن تحميل النص %@!";
 "alert.error_saving_file" = "حدث خطأ في أثناء الحفظ %@: %@";

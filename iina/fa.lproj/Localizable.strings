@@ -263,6 +263,7 @@
 "alert.wrong_url_format" = "فرمت URL استباه است.";
 
 "alert.error_open" = "فایل یا استریم باز نمی شود!";
+"alert.error_open.detailed" = "Cannot open file or stream: %@";
 "alert.error_finding_file" = "فایل %@ پیدا نشد!";
 "alert.error_loading_script" = "این اسکریپت باز نمی شود: %@";
 "alert.error_saving_file" = "خطا در هنگام ذخیره‌ی %@: %@";

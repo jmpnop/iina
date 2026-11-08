@@ -261,6 +261,7 @@
 "alert.wrong_url_format" = "Sai định dạng URL.";
 
 "alert.error_open" = "Không thể mở tệp hoặc luồng!";
+"alert.error_open.detailed" = "Cannot open file or stream: %@";
 "alert.error_finding_file" = "Không thể tìm thấy tệp %@!";
 "alert.error_loading_script" = "Không thể tải script %@!";
 "alert.error_saving_file" = "Đã xảy ra lỗi khi lưu %@: %@";

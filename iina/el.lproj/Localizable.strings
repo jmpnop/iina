@@ -261,6 +261,7 @@
 "alert.wrong_url_format" = "Λάθος μορφή URL.";
 
 "alert.error_open" = "Αδυναμία ανοίγματος αρχείου ή ροής!";
+"alert.error_open.detailed" = "Cannot open file or stream: %@";
 "alert.error_finding_file" = "Αδυναμία εύρεσης αρχείου %@!";
 "alert.error_loading_script" = "Αδυναμία φόρτωσης δέσμης ενεργειών %@!";
 "alert.error_saving_file" = "Προέκυψε σφάλμα κατά την αποθήκευση %@: %@";
