@@ -8,6 +8,7 @@
 
 /* Begin PBXBuildFile section */
 		0133D60AEE3D526FA3C454B2 /* VideoTimeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 816B3A67CCC89FABCCD3C1E9 /* VideoTimeTests.swift */; };
+		AA01F27F20AB000000000001 /* DiagnosticsAndPrefsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA01F27F20AB000000000002 /* DiagnosticsAndPrefsTests.swift */; };
 		1326717E20852D0D000FA7E2 /* SubChooseViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 1326718020852D0D000FA7E2 /* SubChooseViewController.xib */; };
 		3412DB8E2C2FC64C00BBC142 /* Equalizations.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3412DB8D2C2FC64800BBC142 /* Equalizations.swift */; };
 		3415BC8A2FC82FD9003B3FBD /* TimePreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3415BC892FC82FD5003B3FBD /* TimePreviewView.swift */; };
@@ -1180,6 +1181,7 @@
 		71CC6F02488B89BF988739F5 /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.sdk/System/Library/Frameworks/Cocoa.framework; sourceTree = DEVELOPER_DIR; };
 		72CAEE6D1E229EAE00B8C894 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/PrefGeneralViewController.strings"; sourceTree = "<group>"; };
 		816B3A67CCC89FABCCD3C1E9 /* VideoTimeTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = VideoTimeTests.swift; sourceTree = "<group>"; };
+		AA01F27F20AB000000000002 /* DiagnosticsAndPrefsTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = DiagnosticsAndPrefsTests.swift; sourceTree = "<group>"; };
 		8400D5C21E17C6D2006785F5 /* AboutWindowController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AboutWindowController.swift; sourceTree = "<group>"; };
 		8400D5C71E1AB2F1006785F5 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/MainWindowController.xib; sourceTree = "<group>"; };
 		8400D5D31E1AB312006785F5 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/InspectorWindowController.xib; sourceTree = "<group>"; };
@@ -1945,6 +1947,7 @@
 				C494A084D3A5F2F2DF0D6BA7 /* URLSchemeSecurityTests.swift */,
 				57068D7AF3D4741E60C1D535 /* OSDTemplateTests.swift */,
 				09729DBE948FCDDF23BB442F /* VideoRotateTests.swift */,
+				AA01F27F20AB000000000002 /* DiagnosticsAndPrefsTests.swift */,
 			);
 			name = iinaTests;
 			path = iinaTests;
@@ -2989,6 +2992,7 @@
 				A7E55C8F87A614D0089138C5 /* URLSchemeSecurityTests.swift in Sources */,
 				6B6C5184317910977E2AE3B6 /* OSDTemplateTests.swift in Sources */,
 				9D0CD1D927131148562A16AC /* VideoRotateTests.swift in Sources */,
+				AA01F27F20AB000000000001 /* DiagnosticsAndPrefsTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
